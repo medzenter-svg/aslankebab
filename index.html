@@ -815,7 +815,33 @@
     </div>
   </header>
 
-  <main>
+  <main><!-- Weihnachtsangebot START -->
+<aside id="weihnachtsangebot" data-active="true"
+  style="display:none;background:#421311;padding:20px;text-align:center">
+
+  <figure style="max-width:640px;margin:auto;border:2px solid #d99a39;border-radius:12px;overflow:hidden">
+
+    <img src="assets/weihnachtsangebot.jpg"
+      alt="Weihnachts- und Neujahrsangebote"
+      style="display:block;width:100%;height:auto">
+
+    <figcaption style="background:#681c1a;color:#ffe2a8;padding:18px;font-size:22px;font-weight:bold">
+      Nur zur Abholung im Laden. Keine Lieferung.
+    </figcaption>
+
+  </figure>
+</aside>
+
+<script>
+  (() => {
+    const offer = document.getElementById('weihnachtsangebot');
+    if (offer.dataset.active === 'true' &&
+        Date.now() < Date.parse('2027-01-11T00:00:00+01:00')) {
+      offer.style.display = 'block';
+    }
+  })();
+</script>
+<!-- Weihnachtsangebot ENDE -->
     <section class="hero" id="start">
       <div class="container">
         <div class="hero-content">
